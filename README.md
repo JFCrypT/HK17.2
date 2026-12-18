@@ -93,6 +93,8 @@ HK17.2/
 ├── attacks/
 │   ├── bernstein_li-attack.py
 │   ├── cayley_hamilton-attack.py
+│   ├── claude_attack.py
+│   ├── deepseek_attack.py
 │   ├── exhaustive_attack.py
 │   └── oB_cancellation-attack.py
 ├── esp32/
@@ -254,6 +256,8 @@ The `attacks/` directory contains experimental attacks against the protocol vers
 
 - `attacks/bernstein_li-attack.py`: applies the Bernstein-Li-style linearization analysis to the original HK17 construction and to the definitive HK17.2 v2 construction for comparison.
 - `attacks/cayley_hamilton-attack.py`: Cayley-Hamilton-type matrix-factor recovery experiment against the definitive HK17.2 v2 matrix layer.
+- `attacks/claude_attack.py`: experimental attack proposed by Claude against HK17.2 v2.
+- `attacks/deepseek_attack.py`: DeepSeek refactoring of the Claude attack, evaluated without changing the protocol requirement that `q` is always even. The refactored attack was unsuccessful.
 - `attacks/exhaustive_attack.py`: exhaustive search over ordered left-associated products of public elements against HK17.2 v1, where `oB` is available.
 - `attacks/oB_cancellation-attack.py`: direct cancellation attack against HK17.2 v1, demonstrating that knowledge of an invertible public `oB` enables recovery of the shared key.
 
@@ -263,6 +267,8 @@ The target versions are therefore:
 |---|---|
 | Bernstein-Li-style linearization | Original HK17 and HK17.2 v2 |
 | Cayley-Hamilton-type attack | HK17.2 v2 |
+| Claude attack | HK17.2 v2 |
+| DeepSeek refactoring of the Claude attack | HK17.2 v2 |
 | Exhaustive public-element attack | HK17.2 v1 |
 | `oB` cancellation attack | HK17.2 v1 |
 
